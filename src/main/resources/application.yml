@@ -13,9 +13,14 @@ spring:
     url: jdbc:mysql://blzt7pc28395qlom:wjkxd7qex4e7vtcc@g8r9w9tmspbwmsyo.cbetxkdyhwsb.us-east-1.rds.amazonaws.com:3306/jp2ge6cbw10aogap
     username: blzt7pc28395qlom
     password: wjkxd7qex4e7vtcc
+    hikari:
+      maximum-pool-size: 3
+      minimum-idle: 1
   jpa:
+    database-platform: org.hibernate.dialect.MySQL8Dialect
     hibernate:
       ddl-auto: update
     properties:
-      database-platform: org.hibernate.dialect.MySQL8Dialect
+      hibernate:
+        dialect: org.hibernate.dialect.MySQL8Dialect
     show-sql: true
