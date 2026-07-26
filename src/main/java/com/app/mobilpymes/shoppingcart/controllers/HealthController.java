@@ -10,6 +10,10 @@ public class HealthController {
 
     @GetMapping("/health")
     public Map<String, String> health() {
-        return Map.of("status", "Aplicación online");
+        return Map.of(
+            "status", "Aplicación online",
+            "instance", "aux-node",
+            "role", "secondary"
+        );
     }
 }
