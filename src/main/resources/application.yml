@@ -14,8 +14,10 @@ spring:
     username: blzt7pc28395qlom
     password: wjkxd7qex4e7vtcc
   jpa:
+    database-platform: org.hibernate.dialect.MySQL8Dialect
     hibernate:
       ddl-auto: update
     properties:
-      database-platform: org.hibernate.dialect.MySQL8Dialect
+      hibernate:
+        dialect: org.hibernate.dialect.MySQL8Dialect
     show-sql: true
