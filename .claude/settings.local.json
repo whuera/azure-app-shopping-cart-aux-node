@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mvn clean:*)",
+      "Bash(xargs grep:*)",
+      "Bash(npm run:*)",
+      "Bash(npx mcp-remote:*)",
+      "Bash(claude mcp:*)",
+      "mcp__cloudflare__execute",
+      "Bash(curl:*)",
+      "Bash(gh repo:*)",
+      "Bash(cp:*)"
+    ]
+  }
+}
